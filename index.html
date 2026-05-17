@@ -1,14 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Project</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>library app</title>
 </head>
 <body>
+    <h1>My Library</h1>
+    <div id="bookContainer"></div>
 
-  <h1>Hello World</h1>
+    <button id="bookbtn">New Book</button>
 
-  <script src="script.js"></script>
+    <dialog id="bookDialog">
+        <form id="bookForm">
+            <input type="text" id="title" placeholder="Title" required>
+            <input type="text" id="author" placeholder="Author" required>
+            <input type="number" id="pages" placeholder="Pages" required>
+            <label>
+                <input type="checkbox" id="read">
+                Read
+            </label>
+
+            <button type="submit">Add Book</button>
+            <button type="button" id="closeDialog">Close</button>
+        </form>
+    </dialog>
+
+    <script src="script.js"></script>
+    
 </body>
 </html>
